@@ -18,3 +18,5 @@ Other technical changes needed:
 
 Most difficult part however is to find the right tract/patch/visit that can demonstrate the same idea of the original notebooks.
 Sometime this is straightforward but sometimes one needs to look around to find the appropriate example.  
+
+**Important**: When ready to open a PR, make sure you pick `LSSTDESC/StackClub` as your base, not `LSSTScienceCollaborations/StackClub`.
