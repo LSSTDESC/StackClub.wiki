@@ -1,3 +1,5 @@
+# Stack Club Meets DC2
+
 Welcome to "Stack Club Meets DC2". We use this wiki page for instructions and notes that are specific to DESC. 
 
 ## Notebooks that have been migrated to DESC env + DC2 data
