@@ -1,5 +1,7 @@
 Welcome to "Stack Club meets DC2". We can use this wiki to add notes that are specific to DESC. 
 
+If you want to obtain "write" access to this repo, please visit the [LSSTDESC/stackclub](https://github.com/orgs/LSSTDESC/teams/stackclub/members) team and click the "Request to join" button on the upper right.
+
 ## Migrate to using DESC env + DC2 data
 
 For Python environment, I found the kernel `desc-stack-weekly-latest` works well for most notebooks. 
