@@ -1,8 +1,17 @@
-Welcome to "Stack Club meets DC2". We can use this wiki to add notes that are specific to DESC. 
+Welcome to "Stack Club Meets DC2". We use this wiki page for instructions and notes that are specific to DESC. 
 
-If you want to obtain "write" access to this repo, please visit the [LSSTDESC/stackclub](https://github.com/orgs/LSSTDESC/teams/stackclub/members) team and click the "Request to join" button on the upper right.
+## Notebooks that have been migrated to DESC env + DC2 data
 
-## Migrate to using DESC env + DC2 data
+- [Deblending in DRP](https://github.com/LSSTDESC/StackClub/blob/master/Deblending/lsst_stack_deblender.ipynb) - Nov 19, 2020
+
+## Instructions to run a notebook with DESC environments 
+
+Follow the [instructions here](https://confluence.slac.stanford.edu/x/Xgg4Dg) *(DESC members only)*, and replace `LSSTDESC/DC2-analysis` with `LSSTDESC/StackClub`. 
+
+## Instructions to migrate a notebook to DESC env + DC2 data
+
+*Note: If you want to obtain "write" access to this repo, please visit the [LSSTDESC/stackclub](https://github.com/orgs/LSSTDESC/teams/stackclub/members) team and click the "Request to join" button on the upper right.*
+
 
 For Python environment, I found the kernel `desc-stack-weekly-latest` works well for most notebooks. 
 
