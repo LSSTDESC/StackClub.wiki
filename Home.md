@@ -4,7 +4,9 @@ Welcome to "Stack Club Meets DC2". We use this wiki page for instructions and no
 
 ## Notebooks that have been migrated to DESC env + DC2 data
 
-- [Deblending in DRP](https://github.com/LSSTDESC/StackClub/blob/master/Deblending/lsst_stack_deblender.ipynb) - Nov 19, 2020
+- [Gen-2 Butler Tutorial](https://github.com/LSSTDESC/StackClub/blob/master/Basics/ButlerTutorial.ipynb) - Nov 29, 2020, modified by @johannct
+- [Exploring a Data Repository](https://github.com/LSSTDESC/StackClub/blob/master/Basics/Exploring_A_Data_Repo.ipynb) - Nov 29, 2020, modified by @johannct, @yymao
+- [Deblending in DRP](https://github.com/LSSTDESC/StackClub/blob/master/Deblending/lsst_stack_deblender.ipynb) - Nov 19, 2020, modified by @yymao
 
 ## Instructions to run a notebook with DESC environments 
 
